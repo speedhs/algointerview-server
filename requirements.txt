@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+async-exit-stack
+async-generator
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+python-dotenv
